@@ -3,7 +3,7 @@ import { sidebarPathGen } from '../pathGen.mjs'
 import { pagefindPlugin } from 'vitepress-plugin-pagefind'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: 'iLx1',
+  title: '黄',
   description: 'note and article',
   srcDir: 'src',
   base: '/xdoc/',
